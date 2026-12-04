@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>CSS Effects</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            margin: 40px auto;
+            border-radius: 10px;
+            transition: 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: translateY(-5px);
+        }
+
+        .box {
+            width: 60px;
+            height: 60px;
+            background-color: orange;
+            margin: 30px auto;
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-50px);
+            }
+
+            to {
+                transform: translateX(50px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Effects</h1>
+
+    <div class="card">
+        <h2>Welcome</h2>
+        <p>Learn CSS transforms and transitions.</p>
+        <button>Click Here</button>
+    </div>
+
+    <h2>Animation Example</h2>
+
+    <div class="box"></div>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Food Menu</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8e7;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: brown;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .item {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            border: 2px solid orange;
+            border-radius: 10px;
+            text-align: center;
+            flex: 1 1 200px;
+            max-width: 250px;
+        }
+
+        .item h2 {
+            color: brown;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        button {
+            background-color: orange;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .item {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="item">
+            <h2>Pizza</h2>
+            <p>Delicious cheese pizza with fresh toppings.</p>
+            <p class="price">₹199</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="item">
+            <h2>Burger</h2>
+            <p>Fresh burger with crispy patty and cheese.</p>
+            <p class="price">₹99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="item">
+            <h2>Pasta</h2>
+            <p>Creamy pasta with delicious Italian flavors.</p>
+            <p class="price">₹149</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="item">
+            <h2>Sandwich</h2>
+            <p>Healthy sandwich with fresh vegetables.</p>
+            <p class="price">₹79</p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

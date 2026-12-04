@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>College Event</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5fa;
+            margin: 0;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 90%;
+                box-sizing: border-box;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Annual Fest 2026</h1>
+        <p>Join Us for Fun, Music and Events</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500"
+                alt="College music event" loading="lazy">
+            <h2>Music Festival</h2>
+            <p>Enjoy live music and performances.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500"
+                alt="Students participating in a workshop" loading="lazy">
+            <h2>Tech Workshop</h2>
+            <p>Learn new technologies and skills.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=500"
+                alt="College celebration event" loading="lazy">
+            <h2>Cultural Event</h2>
+            <p>Enjoy dance, drama and cultural activities.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 College Annual Fest</p>
+    </footer>
+
+</body>
+</html>

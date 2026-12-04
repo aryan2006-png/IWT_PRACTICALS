@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            background-color: white;
+            width: 60%;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p:first-child {
+            color: green;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+            border: 2px solid blue;
+            outline: none;
+        }
+
+        .info::before {
+            content: "➤ ";
+            color: green;
+        }
+
+        .info::after {
+            content: " ✓";
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>CSS Pseudo Selectors</h1>
+
+        <p>Welcome to CSS styling.</p>
+
+        <p class="info">Pseudo-elements add extra content.</p>
+
+        <p>Hover over the button to see the effect.</p>
+
+        <br>
+
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+        <button>Click Here</button>
+
+    </div>
+
+</body>
+</html>

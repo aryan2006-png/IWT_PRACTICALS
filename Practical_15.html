@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Responsive Webpage</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2ff;
+            margin: 0;
+            padding: 2vw;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+            font-size: 3vw;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2vw;
+        }
+
+        .box {
+            background-color: white;
+            width: 25%;
+            padding: 2rem;
+            text-align: center;
+            border: 2px solid blue;
+            border-radius: 10px;
+            box-sizing: border-box;
+        }
+
+        .box h2 {
+            color: blue;
+        }
+
+        /* Tablet */
+        @media (max-width: 900px) {
+            h1 {
+                font-size: 5vw;
+            }
+
+            .box {
+                width: 45%;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 7vw;
+            }
+
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .box {
+                width: 90%;
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Responsive Web Design</h1>
+
+    <div class="container">
+
+        <div class="box">
+            <h2>Mobile</h2>
+            <p>Designed for mobile phones.</p>
+        </div>
+
+        <div class="box">
+            <h2>Tablet</h2>
+            <p>Designed for tablet devices.</p>
+        </div>
+
+        <div class="box">
+            <h2>Desktop</h2>
+            <p>Designed for desktop screens.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
